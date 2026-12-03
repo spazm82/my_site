@@ -63,10 +63,10 @@ RELEASES = [{'photo': "photo/1.jpg",
              'url_button': "https://band.link/vfS1U",
              'icon_button': "🎵"},
              {'photo': "photo/11.jpg",
-             'audio_ya_link': "https://disk.yandex.ru/d/ZWSjITpLZfCQog",
+             'audio_ya_link': "https://music.yandex.ru/artist/25824937",
              'format_audio': "audio/mpeg",
-             'button_name': "На стриминговых площадках пока не доступен трек",
-             'url_button': "https://music.yandex.ru/artist/25824937",
+             'button_name': "Пресэйв",
+             'url_button': "https://band.link/yUW0N",
              'icon_button': "🎵"},
             ]
 
